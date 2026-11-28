@@ -1,0 +1,10 @@
+## Interface: 30300
+## Title: |cff1784d1ElvUI|r Custom DataTexts
+## Notes: Collection of custom DataTexts for ElvUI 6.09.
+## Author: Custom
+## Version: 1.0
+## Dependencies: ElvUI
+## OptionalDeps: RaidBrowser, LootClicker
+
+RaidBrowser.lua
+LootClicker.lua
