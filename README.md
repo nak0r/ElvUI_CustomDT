@@ -15,7 +15,7 @@ Provides a quick-launch button for [RaidBrowser](https://github.com/Ostoic/RaidB
 * **Tooltip:** Displays usage hint; prints a chat warning if `RaidBrowser` is not loaded.
 
 ### 2. LootClicker (`LootClicker.lua`)
-Provides live status tracking and quick controls for **LootClicker**.
+Provides live status tracking and quick controls for [LootClicker](https://gitlab.com/Artur91425/LootClicker/).
 * **Display:** `Auto Loot: ON` (green) or `Auto Loot: OFF` (red), updating automatically whenever LootClicker is toggled from any source.
 * **Left-Click:** Toggles LootClicker on or off.
 * **Right-Click:** Opens the LootClicker Interface Options panel.
