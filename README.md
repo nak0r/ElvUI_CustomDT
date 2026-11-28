@@ -20,6 +20,7 @@ Provides live status tracking and quick controls for [LootClicker](https://gitla
 * **Left-Click:** Toggles LootClicker on or off.
 * **Right-Click:** Opens the LootClicker Interface Options panel.
 * **Tooltip:** Displays current enabled/disabled status, active per-quality roll rules (Uncommon, Rare, Epic) including Smart Disenchant and Only BoE flags, exception item count, and active chat spam filters.
+* <img src="https://github.com/nak0r/ElvUI_CustomDT/blob/main/lootclickerdt.png">
 
 ---
 
