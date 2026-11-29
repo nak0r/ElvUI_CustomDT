@@ -4,7 +4,8 @@
 ## Author: Custom
 ## Version: 1.0
 ## Dependencies: ElvUI
-## OptionalDeps: RaidBrowser, LootClicker
+## OptionalDeps: RaidBrowser, LootClicker, DressMe
 
 RaidBrowser.lua
 LootClicker.lua
+DressMe.lua
